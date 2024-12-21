@@ -69,7 +69,7 @@ This direct diode, TEM00 laser offers high optical power and lowest noise, benef
   <table>
     <tr>
       <td align="center" valign="bottom">
-        <img src="https://github.com/user-attachments/assets/efee918f-55f6-470e-b468-0f5fb95897d2" alt="Vortran Stradus 660" width="200" />
+        <img src="https://github.com/user-attachments/assets/efee918f-55f6-470e-b468-0f5fb95897d2" alt="Vortran Stradus 660" width="180" />
         <br /><strong>Vortran Stradus 660</strong>
       </td>
       <td align="center" valign="bottom">
@@ -104,19 +104,19 @@ The NI USB6349 DAQ is capable of supporting up to 8 digital outputs at any given
     <tr>
       <td align="center" valign="bottom">
         <img src="https://github.com/user-attachments/assets/43048d10-95ac-4204-8de3-7b544847b392" alt="Thorlabs SLS205" width="200" />
-        <br /><strong>PO0: Thorlabs SLS205 Shutter</strong>
+        <br /><strong>PO0: SLS205 Shutter</strong>
       </td>
       <td align="center" valign="bottom">
         <img src="https://github.com/user-attachments/assets/ae81b367-8f38-4c30-b74c-b2d193fd9c6e" alt="Agilent 33220A" width="200" />
-        <br /><strong>PO1: Agilent 33220A Output</strong>
+        <br /><strong>PO1: 33220A Output</strong>
       </td>
       <td align="center" valign="bottom">
-        <img src="https://github.com/user-attachments/assets/efee918f-55f6-470e-b468-0f5fb95897d2" alt="Vortran Stradus 660" width="200" />
-        <br /><strong>PO2: Vortran Stradus 660 Digital Modulation</strong>
+        <img src="https://github.com/user-attachments/assets/efee918f-55f6-470e-b468-0f5fb95897d2" alt="Vortran Stradus 660" width="180" />
+        <br /><strong>PO2: Stradus-660 Dig. Mod.</strong>
       </td>
       <td align="center" valign="bottom">
         <img src="https://github.com/user-attachments/assets/c292d367-0528-45ab-a930-1207cabe9bb6" alt="Thorlabs CCS200" width="200" />
-        <br /><strong>PO3: Thorlabs CCS200 Spectrum Acquisition</strong>
+        <br /><strong>PO3: CCS200 Acquisition</strong>
       </td>
     </tr>
   </table>
@@ -126,19 +126,19 @@ The NI USB6349 DAQ is capable of supporting up to 8 digital outputs at any given
     <tr>
       <td align="center" valign="bottom">
         <img src="https://github.com/user-attachments/assets/43048d10-95ac-4204-8de3-7b544847b392" alt="Thorlabs SLS205" width="200" />
-        <br /><strong>PO0: Thorlabs SLS205 Shutter</strong>
+        <br /><strong>PO0: SLS205 Shutter</strong>
       </td>
       <td align="center" valign="bottom">
         <img src="https://github.com/user-attachments/assets/ae81b367-8f38-4c30-b74c-b2d193fd9c6e" alt="Agilent 33220A" width="200" />
-        <br /><strong>PO1: Agilent 33220A Output</strong>
+        <br /><strong>PO1: 33220A Output</strong>
       </td>
       <td align="center" valign="bottom">
-        <img src="https://github.com/user-attachments/assets/efee918f-55f6-470e-b468-0f5fb95897d2" alt="Vortran Stradus 660" width="200" />
-        <br /><strong>PO2: Vortran Stradus 660 Digital Modulation</strong>
+        <img src="https://github.com/user-attachments/assets/efee918f-55f6-470e-b468-0f5fb95897d2" alt="Vortran Stradus 660" width="180" />
+        <br /><strong>PO2: Stradus-660 Dig. Mod.</strong>
       </td>
       <td align="center" valign="bottom">
         <img src="https://github.com/user-attachments/assets/c292d367-0528-45ab-a930-1207cabe9bb6" alt="Thorlabs CCS200" width="200" />
-        <br /><strong>PO3: Thorlabs CCS200 Spectrum Acquisition</strong>
+        <br /><strong>PO3: CCS200 Acquisition</strong>
       </td>
     </tr>
   </table>
