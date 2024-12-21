@@ -92,14 +92,83 @@ This direct diode, TEM00 laser offers high optical power and lowest noise, benef
 
 
 ## DAQ Devices - Digital Output
-* SLS205 - Toggle Shutter Activation
-* 33220A - Toggle Output Status
-* Stradus600 - Digital Modulation
-* CCS200 - Spectrometer Acquisition
+
+The NI USB6349 DAQ is capable of supporting up to 8 digital outputs at any given time. The current list of devices connected to these outputs is:
+* PO0: Thorlabs SLS205 - TTL triggers toggle shutter activation (0V shutter open / 5V shutter closed
+* PO1: Agilent 33220A - Toggle the output state of a pre-ordained function from the 33220A configuration scripts; requires a voltage-gated burst signal
+* PO2: Vortran Stradus 600 - Switch between 0 and a specified optical output power when set to digital modulation
+* PO3: Thorlabs CCS200 - Begin acquiring spectra according to the specifications outlined in the CCS200 configuration scripts
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="bottom">
+        <img src="https://github.com/user-attachments/assets/43048d10-95ac-4204-8de3-7b544847b392" alt="Thorlabs SLS205" width="200" />
+        <br /><strong>PO0: Thorlabs SLS205 Shutter</strong>
+      </td>
+      <td align="center" valign="bottom">
+        <img src="https://github.com/user-attachments/assets/ae81b367-8f38-4c30-b74c-b2d193fd9c6e" alt="Agilent 33220A" width="200" />
+        <br /><strong>PO1: Agilent 33220A Output</strong>
+      </td>
+      <td align="center" valign="bottom">
+        <img src="https://github.com/user-attachments/assets/efee918f-55f6-470e-b468-0f5fb95897d2" alt="Vortran Stradus 660" width="200" />
+        <br /><strong>PO2: Vortran Stradus 660 Digital Modulation</strong>
+      </td>
+      <td align="center" valign="bottom">
+        <img src="https://github.com/user-attachments/assets/c292d367-0528-45ab-a930-1207cabe9bb6" alt="Thorlabs CCS200" width="200" />
+        <br /><strong>PO3: Thorlabs CCS200 Spectrum Acquisition</strong>
+      </td>
+    </tr>
+  </table>
+</div>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="bottom">
+        <img src="https://github.com/user-attachments/assets/43048d10-95ac-4204-8de3-7b544847b392" alt="Thorlabs SLS205" width="200" />
+        <br /><strong>PO0: Thorlabs SLS205 Shutter</strong>
+      </td>
+      <td align="center" valign="bottom">
+        <img src="https://github.com/user-attachments/assets/ae81b367-8f38-4c30-b74c-b2d193fd9c6e" alt="Agilent 33220A" width="200" />
+        <br /><strong>PO1: Agilent 33220A Output</strong>
+      </td>
+      <td align="center" valign="bottom">
+        <img src="https://github.com/user-attachments/assets/efee918f-55f6-470e-b468-0f5fb95897d2" alt="Vortran Stradus 660" width="200" />
+        <br /><strong>PO2: Vortran Stradus 660 Digital Modulation</strong>
+      </td>
+      <td align="center" valign="bottom">
+        <img src="https://github.com/user-attachments/assets/c292d367-0528-45ab-a930-1207cabe9bb6" alt="Thorlabs CCS200" width="200" />
+        <br /><strong>PO3: Thorlabs CCS200 Spectrum Acquisition</strong>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ## DAQ Devices - Analogue Input
-* Photodiode (Transmission)
-* Photodiode (Reflection)
-* Photodiode (SLS205 Power Meter)
-* 33220A (Signal Output)
-* 
+* AI0: Thorlabs PDA100A2 (Transmission)
+* AI1: Thorlabs PDA100A2 (Reflection)
+* AI2: Thorlabs SLS205 (Internal Power Meter)
+* AI3: Agilent 33220A (Signal Output)
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="bottom">
+        <img src="https://github.com/user-attachments/assets/a2d30e4a-7257-4197-bd47-7433c5a6a130" alt="Thorlabs PDA100A2" width="200" />
+        <br /><strong>AI0: Thorlabs PDA100A2 (Transmission)</strong>
+      </td>
+      <td align="center" valign="bottom">
+        <img src="https://github.com/user-attachments/assets/a2d30e4a-7257-4197-bd47-7433c5a6a130" alt="Thorlabs PDA100A2" width="200" />
+        <br /><strong>AO1: Thorlabs PDA100A2 (Reflection)</strong>
+      </td>
+      <td align="center" valign="bottom">
+        <img src="https://github.com/user-attachments/assets/43048d10-95ac-4204-8de3-7b544847b392" alt="Thorlabs SLS205" width="200" />
+        <br /><strong>AO2: Thorlabs SLS205 Internal Power Meter</strong>
+      </td>
+      <td align="center" valign="bottom">
+        <img src="https://github.com/user-attachments/assets/ae81b367-8f38-4c30-b74c-b2d193fd9c6e" alt="Agilent 33220A" width="200" />
+        <br /><strong>AO3: Agilent 33220A Output</strong>
+      </td>
+    </tr>
+  </table>
+</div>
